@@ -35,6 +35,6 @@ class PostmanEchoTest {
                 .post("/post")
                 .then()
                 .statusCode(200)
-                .body("build_fallen", equalTo(testData));
+                .body("data", equalTo(testData));
     }
 }
